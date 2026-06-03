@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DprCG.Core\DprCG.Core.csproj" />
+    <ProjectReference Include="..\DprCG.Model\DprCG.Model.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Repo\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--<PackageReference Include="Dapper" Version="2.1.72" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.3" />-->
+
+	  <PackageReference Include="Dapper" Version="2.1.72" />
+
+	  <PackageReference Include="Microsoft.Extensions.Logging" Version="5.0.0" />
+	  <!--<PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.1" />-->
+	  <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+	  <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.3" />
+	  <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.0" />
+
+  </ItemGroup>
+
+</Project>
